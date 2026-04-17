@@ -1,0 +1,30 @@
+# Target
+**/target/
+**/pom.xml.tag
+**/pom.xml.releaseBackup
+**/pom.xml.next
+**/pom.xml.backup
+**/pom.xml.branch
+**/.flattened-pom.xml
+**/jacoco.exec
+**/default.exec
+
+# Log files
+**/log/
+**/*.log
+
+# IDEs and editors
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+bin/
+**/bin/
+tmp/
+**/tmp/
+
+# Reconstruction scripts
+reconstruct_backend_git.ps1
+reconstruct_frontend_git.ps1
